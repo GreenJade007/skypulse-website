@@ -1,0 +1,28 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&display=swap');
+:root{--bg:#050505;--text:#f2f2f2;--muted:#8a8a8a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Playfair Display',serif}
+a{color:inherit;text-decoration:none}
+.intro{position:fixed;inset:0;background:#000;display:flex;align-items:center;justify-content:center;z-index:999;animation:introFade 2.5s ease forwards}
+@keyframes introFade{0%{opacity:1}70%{opacity:1}100%{opacity:0;visibility:hidden}}
+.nav-hover-zone{position:fixed;left:0;top:0;width:40px;height:100%;z-index:19}
+.vnav{position:fixed;left:0;top:50%;transform:translateY(-50%);padding:24px 20px;background:rgba(0,0,0,.85);backdrop-filter:blur(6px);display:flex;flex-direction:column;gap:22px;font-size:13px;letter-spacing:2px;z-index:20;opacity:0;pointer-events:none;transition:opacity .4s ease}
+.nav-hover-zone:hover+.vnav,.vnav:hover{opacity:1;pointer-events:auto}
+.vnav a{color:#ccc}
+.vnav a:hover{color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('/condor-bg.jpg') center/cover no-repeat;opacity:.18}
+.hero-title{position:relative;font-size:clamp(120px,18vw,260px);font-weight:300;letter-spacing:-4px;transition:transform .3s ease-out}
+.hero-sub{position:absolute;bottom:80px;width:100%;text-align:center;font-size:12px;letter-spacing:3px;color:var(--muted)}
+.scroll{position:absolute;bottom:30px;width:100%;text-align:center;font-size:10px;letter-spacing:3px;color:#666}
+.section{padding:140px 60px}
+.section h1{font-size:64px;font-weight:300}
+.image{margin-top:60px;height:70vh;background:linear-gradient(135deg,#111,#222);display:flex;align-items:center;justify-content:center;color:#777;font-size:14px}
+.image.small{height:40vh;margin-top:40px}
+.collection{margin-top:80px;display:flex;flex-direction:column;gap:36px}
+.collect-item{display:flex;gap:20px;font-size:22px}
+.collect-item span{color:#666}
+.timeline{margin-top:80px;display:flex;flex-direction:column;gap:24px;font-size:16px}
+.timeline span{color:#666}
+.footer{padding:80px 40px;text-align:center;font-size:12px;letter-spacing:3px;color:#666}
